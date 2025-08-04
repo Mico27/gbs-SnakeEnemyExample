@@ -1,0 +1,154 @@
+{
+  "_resourceType": "sprite",
+  "id": "02f29aca-d89b-425a-870d-4e18f0b0c3e0",
+  "name": "snake",
+  "symbol": "sprite_snake",
+  "states": [
+    {
+      "id": "ebc9dd90-d664-46bf-9e80-781f371c3316",
+      "name": "",
+      "animationType": "multi",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "e2251975-1868-4fb3-adfe-7628d0d06c22",
+          "frames": [
+            {
+              "id": "696df8f3-f750-4faf-aefa-f4192a679d8e",
+              "tiles": [
+                {
+                  "id": "00673615-5079-4f92-b3e4-27e8652ef1ad",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": true,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "c2df311f-8e92-4b5a-886f-c6dee5c4a947",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": true,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "6ae59dc0-5a97-481c-8ea7-c06492f1d6c0",
+          "frames": [
+            {
+              "id": "e101d2c9-c620-47b6-980e-88501212a67a",
+              "tiles": [
+                {
+                  "id": "bb081ef4-6bae-4bd1-b275-a88761449e9e",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "f8bda210-e2a7-4322-a7cd-03913ad3c319",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "387e6f45-e69c-4d12-a285-a7bb20f69de6",
+          "frames": [
+            {
+              "id": "6d3dfdfd-5fc9-444d-9318-6f74c32def01",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "22e2b17d-6db9-4e1d-b35d-4ddf69ecfc3f",
+          "frames": [
+            {
+              "id": "ddc2dd56-612d-41f5-a5ed-0a6334f8671a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9ed8e95d-e05b-4c38-bc93-c0de5ed00f14",
+          "frames": [
+            {
+              "id": "a531180e-ac4a-4b2f-b93a-e0bfec4028d3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5b186b60-25a0-4e40-9f3e-f84f366026bb",
+          "frames": [
+            {
+              "id": "248421f5-d832-4f32-bba5-05d16d46fbfa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ce546167-7669-4fe6-b495-2dd47b97ea4f",
+          "frames": [
+            {
+              "id": "dbe2fe1c-d780-4927-b2d2-a09605277287",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4ee2e2d9-6076-433d-acce-520294b381c8",
+          "frames": [
+            {
+              "id": "b43fe162-9b97-43a3-a300-0040b31ccdd6",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 4,
+  "boundsY": 0,
+  "boundsWidth": 8,
+  "boundsHeight": 8,
+  "animSpeed": 15,
+  "filename": "snake.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "e9ba8e4cda0b6851bf3734ba9545549f44d6b2a9"
+}

@@ -1,0 +1,9 @@
+{
+  "_resourceType": "music",
+  "id": "1af6922e-232a-4b32-94fc-34433bbc70f3",
+  "name": "template",
+  "symbol": "song_template",
+  "filename": "template.mod",
+  "settings": {},
+  "type": "mod"
+}

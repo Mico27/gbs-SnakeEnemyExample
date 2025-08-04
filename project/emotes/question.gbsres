@@ -1,0 +1,9 @@
+{
+  "_resourceType": "emote",
+  "id": "3e04684f-fa5b-4b1a-9d4d-46fa03fce91c",
+  "name": "question",
+  "symbol": "emote_question",
+  "width": 16,
+  "height": 16,
+  "filename": "question.png"
+}

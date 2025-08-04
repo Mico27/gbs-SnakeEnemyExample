@@ -1,0 +1,9 @@
+{
+  "_resourceType": "emote",
+  "id": "f02c5b6a-e0a4-4df1-ae7c-7b39199bc924",
+  "name": "pause",
+  "symbol": "emote_pause",
+  "width": 16,
+  "height": 16,
+  "filename": "pause.png"
+}

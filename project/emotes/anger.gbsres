@@ -1,0 +1,9 @@
+{
+  "_resourceType": "emote",
+  "id": "df93c21a-dc4e-4db9-b474-ad1b13afbe9f",
+  "name": "anger",
+  "symbol": "emote_anger",
+  "width": 16,
+  "height": 16,
+  "filename": "anger.png"
+}

@@ -1,0 +1,11 @@
+{
+  "_resourceType": "tileset",
+  "id": "4ceb5e6b-4993-45c8-8412-e9d3323b028b",
+  "name": "meta_tileset",
+  "symbol": "tileset_meta_tileset",
+  "width": 16,
+  "height": 16,
+  "imageWidth": 128,
+  "imageHeight": 128,
+  "filename": "meta_tileset.png"
+}

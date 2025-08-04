@@ -1,0 +1,9 @@
+{
+  "_resourceType": "emote",
+  "id": "882e58db-bf26-4081-baa0-a675c78d6bcc",
+  "name": "sleep",
+  "symbol": "emote_sleep",
+  "width": 16,
+  "height": 16,
+  "filename": "sleep.png"
+}

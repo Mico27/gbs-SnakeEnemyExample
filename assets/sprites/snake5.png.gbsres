@@ -1,0 +1,114 @@
+{
+  "_resourceType": "sprite",
+  "id": "ce9a24df-1227-4b00-9f8f-c5ad64150504",
+  "name": "snake5",
+  "symbol": "sprite_snake5",
+  "states": [
+    {
+      "id": "eac3a1d9-a85b-4c50-934a-c0f9d57ab099",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "68c4d736-7eb4-4ea9-b6bc-7dda1e57a711",
+          "frames": [
+            {
+              "id": "9fa50596-634e-4789-8047-4e41bdc5a353",
+              "tiles": [
+                {
+                  "id": "c8af050f-aaf3-49a4-ba00-b7f46503a861",
+                  "x": 4,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7b85b0c4-d37d-4a81-8940-310e4d065724",
+          "frames": [
+            {
+              "id": "b5fefd32-7568-4166-83f4-fc3abee90a10",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "70e6c326-8585-4234-ab0c-b0d3777e2503",
+          "frames": [
+            {
+              "id": "5841222b-170f-4865-9b8e-fde6e229a3af",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "01c083c9-c5af-4b88-a11d-776e59e90ae7",
+          "frames": [
+            {
+              "id": "f4dd9359-0616-42e0-9538-2f55bae07b77",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "86950b3f-248a-4420-8c88-6736656d53f9",
+          "frames": [
+            {
+              "id": "d991ed53-ba34-458d-99a0-0aabd02a704c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "649b7685-bcf8-4697-89ee-fdaa7629792b",
+          "frames": [
+            {
+              "id": "c2fbf48d-b207-4691-880b-7faf77b84460",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1a0a9adf-8c6c-4e4a-b644-861afa8e1286",
+          "frames": [
+            {
+              "id": "50b9af3a-97ea-4628-829b-adb090969186",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8f419c71-045c-4de9-93c4-1a8651add0c2",
+          "frames": [
+            {
+              "id": "adeee14e-ec38-4c5b-b7fc-b29454611d4b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 1,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "snake5.png",
+  "width": 8,
+  "height": 16,
+  "checksum": "385b783fb3701ae37adf3e46f05c93e6ee537576"
+}

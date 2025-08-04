@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "e8367035-70b7-4608-8862-38d8a3faaf47",
+  "name": "placeholder",
+  "symbol": "bg_placeholder",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "placeholder.png",
+  "tileColors": ""
+}
